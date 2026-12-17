@@ -5,6 +5,7 @@ export default function Navbar() {
     <div>
         <ul>
             <li><Link to="/">Könyvek</Link></li>
+            <li><Link to="/ujkonyv">Uj könyv</Link></li>
         </ul>
     </div>
   )
