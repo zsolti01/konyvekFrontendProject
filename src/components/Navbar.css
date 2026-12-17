@@ -1,0 +1,10 @@
+.navbar{
+    background-color: rgb(21, 30, 38);
+}
+
+.navbar ul li{
+    color: white;
+    font-size: 20px;
+    list-style-type: none;
+    text-decoration: none;
+}
